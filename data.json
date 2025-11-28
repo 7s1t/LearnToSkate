@@ -1,0 +1,60 @@
+{
+    "videos": [
+        {
+            "id": 1,
+            "title": "First Video",
+            "description": "This is the first video description.",
+            "videoFile": "videos/ollie_fail1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        },
+        {
+            "id": 2,
+            "title": "Second Video",
+            "description": "This is the second video description.",
+            "videoFile": "videos/ollie_land1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        },
+        {
+            "id": 3,
+            "title": "Second Video",
+            "description": "This is the second video description.",
+            "videoFile": "videos/ollie_land1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        },
+        {
+            "id": 4,
+            "title": "Second Video",
+            "description": "This is the second video description.",
+            "videoFile": "videos/ollie_land1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        },
+        {
+            "id": 5,
+            "title": "Second Video",
+            "description": "This is the second video description.",
+            "videoFile": "videos/ollie_land1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        },
+        {
+            "id": 6,
+            "title": "Second Video",
+            "description": "This is the second video description.",
+            "videoFile": "videos/ollie_land1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        },
+        {
+            "id": 7,
+            "title": "Second Video",
+            "description": "This is the second video description.",
+            "videoFile": "videos/ollie_land1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        },
+        {
+            "id": 8,
+            "title": "Second Video",
+            "description": "This is the second video description.",
+            "videoFile": "videos/ollie_land1.mp4",
+            "thumbnail": "images/ollie1.jpeg"
+        }
+    ]
+}

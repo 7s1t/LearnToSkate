@@ -1,0 +1,67 @@
+/* page background*/
+body {
+    background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapers.com%2Fimages%2Fhd%2Fblack-faded-background-srx6tdtg6s8uu6or.jpg&f=1&nofb=1&ipt=988f0719a5df4b12402080914ace104bb247227559b3bb0f0dfe801ee77bf9f3');
+    background-size: cover;
+    background-position: top;
+    margin: 0; /* removes default margin */
+    height: 80vh;
+    display: flex; /* enables flexbox */
+    justify-content: center; /* horizontal center */
+    align-items: center; /* vertical center */
+}
+
+/* aligns the buttons to fit the page */
+.button-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* auto-adjust columns */
+    column-gap: 40px;
+    row-gap: 80px;
+    padding: 200px;
+    width: 100%;
+}
+
+/* button style */
+.image-button {
+    width: 200px;
+    height: 200px;
+    background-image: url('images/ollie1.jpeg'); /* original image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    cursor: pointer;
+}
+
+/* change of image on hover */
+.image-button:hover {
+    background-image: url('images/ollie2.jpeg'); /* image on hover */
+    background-position: center;
+}
+
+/* trick page layout */
+.trick-page {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* video content container */
+.video-container {
+    max-width: 800px;
+    text-align: center;
+}
+
+/* video player */
+#video-player {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* back button */
+.back-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+}
